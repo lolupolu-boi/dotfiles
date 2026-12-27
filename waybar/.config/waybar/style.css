@@ -1,0 +1,114 @@
+@import 'colors.css';
+
+* {
+    border: none;
+    font-family: "Google Sans Flex", "JetBrainsMono Nerd Font Propo";
+    font-size: 16px;
+    font-weight: 600;
+    font-feature-settings: "tnum";
+    min-height: 0;
+}
+
+
+window#waybar {
+    background: transparent;
+    color: @foreground;
+}
+
+tooltip {
+    background: @surface_container;
+    border: 1px solid @primary;
+}
+
+tooltip label {
+    color: @foreground;
+}
+
+#mode, #clock {
+    padding: 2px 1px;
+}
+
+#battery{
+  padding: 2px 10px;
+}
+
+#mode {
+    background: @surface_container;
+    color: @primary;
+    border-bottom: 3px solid @primary;
+}
+
+#clock {
+    color: @primary;
+    font-weight: bold;
+    font-family: Inter;
+}
+
+#battery {
+    color: @primary;
+    font-family: Inter; 
+    font-weight: bold;
+}
+
+
+#tray {
+  border-radius: 60px;
+  margin-right: 6px;
+}
+
+@keyframes blink {
+    to {
+        background-color: @foreground;
+        color: @background;
+    }
+}
+
+#battery.warning:not(.charging) {
+    background: #f53c3c;
+    color: @foreground;
+    animation-name: blink;
+    animation-duration: 0.5s;
+    animation-timing-function: steps(12);
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+
+#workspaces button.active {  /* waybar button where active workspaces */
+	min-width: 60px;  
+	transition: all 0.7s cubic-bezier(0.34, 1.56, 0.64, 1);
+  background: @primary;
+	color: black;
+	border-radius: 100px;
+}
+
+#workspaces {
+	transition: all 0.7s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+#workspaces button {
+	transition: all 0.7s cubic-bezier(0.34, 1.56, 0.64, 1); /* animation (target time style) */
+  padding: 0 5px;                      
+  color: @foreground;
+  font-weight: 800;
+}
+
+.modules-left,
+.modules-center,
+.modules-right{
+  background-color: @surface_container;
+  color: @on_surface;
+  padding: 0px 6px;
+}
+
+.modules-left {
+  border-radius: 0px 0px 15px 0px;
+}
+
+.modules-center {
+  border-radius: 0px 0px 10px 10px;
+}
+
+.modules-right {
+  border-radius: 0px 0px 0px 15px;
+}
+
+

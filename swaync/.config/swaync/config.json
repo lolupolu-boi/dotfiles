@@ -1,0 +1,81 @@
+{
+  "$schema": "/etc/xdg/swaync/configSchema.json",
+  "positionX": "right",
+  "positionY": "top",
+  "cssPriority": "user",
+  "control-center-width": 400,
+  "fit-to-screen": true,
+
+  "control-center-layer": "overlay",
+  "layer-shell-cover-screen": false,
+
+  "notification-window-width": 400,
+  "notification-icon-size": 40,
+  "notification-body-image-height": 500,
+  "notification-body-image-width": 500,
+  "notification-inline-replies": true,
+  "notification-2fa-action": false,
+
+  "timeout": 3,
+  "timeout-low": 2,
+  "timeout-critical": 6,
+
+  "keyboard-shortcuts": true,
+  "image-visibility": "when-available",
+  "control-center-height": 700,
+  "transition-time": 200,
+  "hide-on-clear": false,
+  "hide-on-action": false,
+  "script-fail-notify": true,
+
+  "widgets": [
+    "dnd",
+    "notifications",
+    "volume",
+    "backlight",
+    "buttons-grid"
+  ],
+
+  "control-center-height": 700,
+  "widget-config": {
+    "dnd": {
+      "text": "Do not disturb"
+    },
+    "volume": {
+      "label": " ",
+      "show-per-app": false
+    },
+    "backlight": {
+      "label": "󰛨 ",
+      "device": "acpi_video0",
+      "subsystem": "backlight"
+    },
+    "buttons-grid": {
+      "buttons-per-row": 5,
+      "actions": [
+        {
+          "label": " ",
+          "command": "nm-connection-editor"
+        },
+        {
+          "label": "󰂯",
+          "command": "blueman-manager"
+        },
+        {
+          "label": "󰍃",
+          "command": "loginctl terminate-user $USER"
+        },
+        {
+          "label": "",
+          "command": "systemctl reboot"
+        },
+        {
+          "label": "󰐥",
+          "command": "systemctl poweroff"
+        }
+      ]
+    }
+  }
+}
+
+

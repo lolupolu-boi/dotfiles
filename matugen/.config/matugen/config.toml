@@ -1,0 +1,56 @@
+[config]
+# Optional: Automatically set wallpaper when running matugen
+[config.wallpaper]
+command = "awww"
+arguments = ["img", "--transition-type", "fade"]
+set = false
+
+# Waybar Template
+[templates.waybar]
+input_path = '~/.config/matugen/templates/waybar.css'
+output_path = '~/.config/waybar/colors.css'
+post_hook = 'pkill -SIGUSR2 waybar'
+
+# Kitty Terminal Template
+[templates.kitty]
+input_path = '~/.config/matugen/templates/kitty.conf'
+output_path = '~/.config/kitty/colors.conf'
+post_hook = 'kill -SIGUSR1 $(pidof kitty)'
+
+[templates.hyprland]
+input_path = '~/.config/matugen/templates/hyprland.lua'
+output_path = '~/.config/hypr/colors.lua'
+post_hook = 'hyprctl reload'
+
+# GTK 3/4 Template (Requires adw-gtk3 theme installed)
+[templates.gtk3]
+input_path = '~/.config/matugen/templates/gtk.css'
+output_path = '~/.config/gtk-3.0/colors.css'
+
+[templates.gtk4]
+input_path = '~/.config/matugen/templates/gtk.css'
+output_path = '~/.config/gtk-4.0/colors.css'
+
+# SwayNC (Notifications)
+[templates.swaync]
+input_path = '~/.config/matugen/templates/swaync.css'
+output_path = '~/.config/swaync/colors.css'
+post_hook = 'swaync-client -rs'
+
+#Rofi 
+[templates.rofi]
+input_path = "~/.config/matugen/templates/rofi.rasi"
+output_path = "~/.local/share/rofi/themes/colors.rasi"
+
+#CAva
+[templates.cava]
+input_path = "~/.config/matugen/templates/cava"
+output_path = "~/.config/cava/themes/matugen"
+post_hook = "pkill -SIGUSR1 cava"
+
+#kvantum
+[templates.kvantum]
+input_path = "~/.config/matugen/templates/kvantum.kvconfig"
+output_path = "~/.config/Kvantum/matugen/matugen.kvconfig"
+post_hook = "kvantummanager --set matugen"
+

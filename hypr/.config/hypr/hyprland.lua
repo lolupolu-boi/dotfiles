@@ -1,0 +1,6 @@
+require("conf.env")
+require("conf.autostart")
+require("conf.binds")
+require("conf.input")
+require("conf.looks")
+require("conf.misc")

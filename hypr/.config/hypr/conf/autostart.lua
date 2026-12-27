@@ -1,0 +1,8 @@
+hl.on("hyprland.start", function()
+  hl.exec_cmd("nm-applet")
+  hl.exec_cmd("awww-daemon")
+  hl.exec_cmd("waybar")
+  hl.exec_cmd("waypaper --restore")
+  hl.exec_cmd("cursor-clip-daemon")
+  hl.exec_cmd("hyprctl setcursor GoogleDot-Black 24")
+end)

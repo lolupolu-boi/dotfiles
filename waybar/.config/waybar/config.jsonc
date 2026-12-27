@@ -1,0 +1,45 @@
+{
+    "layer": "top",
+    "modules-left": ["hyprland/workspaces", "hyprland/mode"],
+    "modules-center": ["clock" ],
+    "modules-right": ["tray", "custom/meteobar", "battery"],
+    "sway/window": {
+        "max-length": 50
+    },
+    "battery": {
+        "format": "{capacity}% {icon}",
+        "format-icons": ["", "", "", "", ""]
+    },
+    "clock": {
+        "format": "{:%H:%M}",
+        "tooltip-format": "<tt>{calendar}</tt>",
+        "calendar": {
+        "mode": "month",
+        "format": {
+        "months": "<b>{}</b>",
+        "today": "<span color='#f38ba8'><b><u>{}</u></b></span>"
+        }
+      }
+    },
+    "tray": {
+    "icon-size": 26,
+    "spacing": 8
+  },
+    "hyprland/workspaces": {
+    "format": "{icon}",
+    "on-click": "activate",
+    "all-outputs": true,
+    "active-only": false
+    },
+    "custom/meteobar": {
+    "exec": "meteobar --location \"Angul, IN\" --format \"{icon} {temp}°\"",
+    "return-type": "json",
+    "interval": 900
+  },
+    }
+    {
+    "margin-top": 6,
+    "margin-left": 10,
+    "margin-right": 10
+    },
+}
