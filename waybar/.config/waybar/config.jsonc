@@ -1,6 +1,6 @@
 {
     "layer": "top",
-    "modules-left": ["hyprland/workspaces", "hyprland/mode"],
+    "modules-left": ["hyprland/workspaces"],
     "modules-center": ["clock" ],
     "modules-right": ["tray", "custom/meteobar", "battery"],
     "sway/window": {
