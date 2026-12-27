@@ -4,3 +4,4 @@ kitty/.config/kitty/colors.conf
 rofi/.local/share/rofi/themes/colors.rasi
 swaync/.config/swaync/colors.css
 waybar/.config/waybar/colors.css
+*.frag
