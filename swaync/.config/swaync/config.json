@@ -55,7 +55,7 @@
       "buttons-per-row": 5,
       "actions": [
         {
-          "label": " ",
+          "label": "  ",
           "command": "nm-connection-editor"
         },
         {
