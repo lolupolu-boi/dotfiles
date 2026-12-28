@@ -337,6 +337,20 @@
 /* Change color for placeholder when no notifications */
 .control-center-list-placeholder {
 	color: @text;
+  background-image: -gtk-icontheme("emblem-ok-symbolic");
+	background-repeat: no-repeat;
+	background-position: center;
+	background-size: 128px 128px
+}
+
+.control-center-list-placeholder image {
+  opacity: 0;
+}
+
+.control-center-list-placeholder label {
+  margin-top: 30px;
+  font-weight: 700;
+  font-size: 16px;
 }
 
 /* Avoid 'annoying' backgroud */
